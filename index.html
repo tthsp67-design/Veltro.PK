@@ -959,36 +959,16 @@
     // 1. OPTIONAL FIREBASE CONFIG (Paste your Firebase keys for live Google/Email/Phone OTP)
     // =========================================================================
     const FIREBASE_CONFIG = {
-      apiKey: "",
-      authDomain: "",
-      projectId: "",
-      storageBucket: "",
-      messagingSenderId: "",
-      appId: ""
-    };
+      apiKey: "AIzaSyAwcRoXz7jwLFNeKqLfhPRo2i0c_Cw5jGE",
+      authDomain: "veltropk-e2192.firebaseapp.com",
+      projectId: "veltropk-e2192",
+   storageBucket: "veltropk-e2192.firebasestorage.app",
+  messagingSenderId: "439084743902",
+  appId: "1:439084743902:web:ebd6a02cb036911e1c564f",
+  measurementId: "G-LZXW4S6PDR"
+};
 
-    let firebaseAuth = null;
-    let confirmationResultRef = null;
-    let demoOtpSent = false;
-
-    if (FIREBASE_CONFIG.apiKey && window.firebase) {
-      try {
-        firebase.initializeApp(FIREBASE_CONFIG);
-        firebaseAuth = firebase.auth();
-        firebaseAuth.onAuthStateChanged((user) => {
-          if (user) {
-            setCurrentUser({
-              name: user.displayName || user.email || user.phoneNumber || "Veltro Member",
-              contact: user.email || user.phoneNumber || "",
-              provider: "firebase"
-            });
-          }
-        });
-      } catch (e) {
-        console.warn("Firebase init skipped:", e);
-      }
-    }
-
+  fsmkvq5m.up.railway.app
     // =========================================================================
     // 2. ADMIN PASSWORD SHA-256 HASH
     // =========================================================================
