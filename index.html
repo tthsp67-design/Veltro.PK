@@ -968,7 +968,18 @@
   measurementId: "G-LZXW4S6PDR"
 };
 
-  fsmkvq5m.up.railway.app
+    // Initialize Firebase (safe: falls back to demo mode if SDK fails to load)
+    let firebaseAuth = null;
+    let confirmationResultRef = null;
+    try {
+      if (window.firebase) {
+        if (!firebase.apps.length) firebase.initializeApp(FIREBASE_CONFIG);
+        firebaseAuth = firebase.auth();
+      }
+    } catch (e) {
+      console.error("Firebase init failed:", e);
+    }
+
     // =========================================================================
     // 2. ADMIN PASSWORD SHA-256 HASH
     // =========================================================================
@@ -1669,8 +1680,7 @@
       const serialized = JSON.stringify(products, null, 2).replace(/</g, "\\u003c");
       let docHtml = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
       docHtml = docHtml.replace(
-        /const DEFAULT_PRODUCTS = \[[\s\S]*?
-    \];/,
+        /const DEFAULT_PRODUCTS = \[[\s\S]*?\n\s*\];/,
         "const DEFAULT_PRODUCTS = " + serialized + ";"
       );
       const blob = new Blob([docHtml], { type: "text/html;charset=utf-8" });
