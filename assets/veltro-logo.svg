@@ -1,0 +1,18 @@
+<svg width="230" height="54" viewBox="0 0 230 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="5" width="44" height="44" rx="12" fill="url(#veltro_grad)"/>
+  <path d="M14 17L24 37L34 17H28.5L24 27L19.5 17H14Z" fill="#FFFFFF"/>
+  <circle cx="33" cy="15" r="2.5" fill="#FACC15"/>
+  <text x="56" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="26" font-weight="800" fill="#0F172A" letter-spacing="-0.5">
+    Veltro
+  </text>
+  <rect x="138" y="15" width="34" height="22" rx="6" fill="#10B981" fill-opacity="0.15"/>
+  <text x="145" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="800" fill="#059669">
+    PK
+  </text>
+  <defs>
+    <linearGradient id="veltro_grad" x1="2" y1="5" x2="46" y2="49" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF5E14"/>
+      <stop offset="1" stop-color="#E11D48"/>
+    </linearGradient>
+  </defs>
+</svg>
